@@ -8,7 +8,7 @@ function App() {
   const [editingId, setEditingId] = useState(null)
 
   // UPDATE THIS WITH YOUR RAILWAY URL LATER
-  const API_URL = 'http://backend2-production-ea0a.up.railway.app/api/items'
+  const API_URL = 'https://backend2-production-ea0a.up.railway.app/api/items'
 
   useEffect(() => {
     fetchItems()
